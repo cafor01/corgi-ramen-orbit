@@ -1062,9 +1062,9 @@ def droplet(c, cx, cy, r, rot=0.0, stretch=1.0):
 
 def draw_floaters(c):
     # Drifting food.
-    draw_egg_half(c, 928, 702, 0.35)
-    draw_narutomaki(c, 858, 800, 34)
-    draw_spoon(c, 556, 888, -0.42)
+    draw_egg_half(c, 940, 690, 0.35)
+    draw_narutomaki(c, 806, 872, 30)
+    draw_spoon(c, 176, 706, -0.85)
     draw_sauce_packet(c, 150, 814, -0.2)
 
     # Broth droplets flung around the slurp.
